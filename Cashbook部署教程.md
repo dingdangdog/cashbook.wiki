@@ -46,63 +46,62 @@ services:
 
 #### Cashbook环境变量详解
 
-> docker环境变量，一般用于容器内部的一些常量配置
-
+`docker环境变量，一般用于容器内部的一些常量配置`
 
 
 **DATABASE_URL**【*请自行修改*】
 
-数据库链接，需要能连上你的数据库
-
-- *示例值*：`postgresql://postgres:postgres@cashbook_db:5432/cashbook?schema=public`
+> 数据库链接，需要能连上你的数据库
+> 
+> - *示例值*：`postgresql://postgres:postgres@cashbook_db:5432/cashbook?schema=public`
 
 
 
 **NUXT_DATA_PATH**【不建议修改】
 
-数据存储未知，现在只有小票图片了
-
-- *示例值*：`/app/data`
+> 数据存储未知，现在只有小票图片了
+> 
+> - *示例值*：`/app/data`
 
 
 
 **NUXT_APP_URL**【*请自行修改*】
 
-自行部署服务后，用于访问服务的根路径，如果有端口号，需要加上端口号
-
-- *示例值*：`https://cashbook.oldmoon.top`
+> 自行部署服务后，用于访问服务的根路径，如果有端口号，需要加上端口号
+> 
+> - *示例值*：`https://cashbook.oldmoon.top`
 
 
 
 **NUXT_AUTH_ORIGIN**【*请自行修改*】
 
-登录授权相关接口地址，需要修改为你的域名/IP！最后要以 /api/auth 结尾！一般就是你的 `NUXT_APP_URL值/api/auth`
-
-- *示例值*：`https://cashbook.oldmoon.top`
+> 登录授权相关接口地址，需要修改为你的域名/IP！最后要以 /api/auth 结尾！一般就是你的 `NUXT_APP_URL值/api/auth`
+> 
+> - *示例值*：`https://cashbook.oldmoon.top`
 
 
 
 **NUXT_AUTH_SECRET** 【*请自行修改*】
 
-前台登录加密使用的密钥 
-
-- *示例值*：`auth_secret`
+> 前台登录加密使用的密钥 
+> 
+> - *示例值*：`auth_secret`
 
 
 
 **NUXT_ADMIN_USERNAME**【*请自行修改*】
 
-后台登录用户名
-
-- *示例值*：`admin`
+> 后台登录用户名
+> 
+> - *示例值*：`admin`
 
 
 
 **NUXT_ADMIN_PASSWORD**【*请自行修改*】
 
-后台登录密码，密码是加密后的，生成密码可前往 `https://cashbook.oldmoon.top/admin/GetPassword` 生成，或独立部署后访问 `NUXT_APP_URL值/admin/GetPassword` 
-
-- *示例值*：`fb35e9343a1c095ce1c1d1eb6973dc570953159441c3ee315ecfefb6ed05f4cc`        
+> 后台登录密码，密码是加密后的，生成密码可前往 `https://cashbook.oldmoon.top/admin/GetPassword` 生成，或独立部署后访问 `NUXT_APP_URL值/admin/GetPassword` 
+> 
+> - *示例值*：`fb35e9343a1c095ce1c1d1eb6973dc570953159441c3ee315ecfefb6ed05f4cc`
 
 
 
