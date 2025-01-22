@@ -180,7 +180,7 @@ services:
 
 - docker-compose.yaml 示例
 
-```yam
+```yaml
 services:
   main:
     container_name: cashbook4
