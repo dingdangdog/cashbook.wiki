@@ -185,8 +185,6 @@ services:
 services:
   main:
     container_name: cashbook4
-    depends_on: 
-      - "db"
     image: dingdangdog/cashbook:4.0.1
     restart: always
     # network_mode: "host"
